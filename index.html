@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Placar de Vôlei</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main-container">
+        <div class="max-w-container">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">⚡ PLACAR DE VÔLEI ⚡</h1>
+                <button id="resetBtn" class="reset-button">🔄 Reiniciar</button>
+            </div>
+
+            <!-- Main Content - Teams -->
+            <div class="teams-grid">
+                <!-- Team 1 -->
+                <div id="team1Card" class="team-card team-card-1">
+                    <!-- Team Name -->
+                    <div class="team-name-section">
+                        <div id="team1Name" class="team-name">Equipe 1</div>
+                        <input 
+                            type="text" 
+                            id="team1NameInput" 
+                            class="team-name-input hidden" 
+                            value="Equipe 1"
+                        >
+                    </div>
+
+                    <!-- Current Score -->
+                    <div class="score-display">
+                        <div id="team1Score" class="current-score">0</div>
+                    </div>
+
+                    <!-- Sets Display -->
+                    <div class="sets-grid">
+                        <div class="set-box">
+                            <div class="set-label">Set 1</div>
+                            <div id="team1Set0" class="set-score">0</div>
+                        </div>
+                        <div class="set-box">
+                            <div class="set-label">Set 2</div>
+                            <div id="team1Set1" class="set-score">0</div>
+                        </div>
+                        <div class="set-box">
+                            <div class="set-label">Set 3</div>
+                            <div id="team1Set2" class="set-score">0</div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button id="team1AddBtn" class="btn-add btn-team-1">➕ Ponto</button>
+                        <button id="team1UndoBtn" class="btn-undo btn-team-1">➖ Desfazer</button>
+                    </div>
+
+                    <!-- Sets Won -->
+                    <div class="sets-won-box">
+                        <div class="sets-won-label">Sets Vencidos</div>
+                        <div id="team1SetsWon" class="sets-won-score">0</div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="divider-container">
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Team 2 -->
+                <div id="team2Card" class="team-card team-card-2">
+                    <!-- Team Name -->
+                    <div class="team-name-section">
+                        <div id="team2Name" class="team-name">Equipe 2</div>
+                        <input 
+                            type="text" 
+                            id="team2NameInput" 
+                            class="team-name-input hidden" 
+                            value="Equipe 2"
+                        >
+                    </div>
+
+                    <!-- Current Score -->
+                    <div class="score-display">
+                        <div id="team2Score" class="current-score">0</div>
+                    </div>
+
+                    <!-- Sets Display -->
+                    <div class="sets-grid">
+                        <div class="set-box">
+                            <div class="set-label">Set 1</div>
+                            <div id="team2Set0" class="set-score">0</div>
+                        </div>
+                        <div class="set-box">
+                            <div class="set-label">Set 2</div>
+                            <div id="team2Set1" class="set-score">0</div>
+                        </div>
+                        <div class="set-box">
+                            <div class="set-label">Set 3</div>
+                            <div id="team2Set2" class="set-score">0</div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button id="team2AddBtn" class="btn-add btn-team-2">➕ Ponto</button>
+                        <button id="team2UndoBtn" class="btn-undo btn-team-2">➖ Desfazer</button>
+                    </div>
+
+                    <!-- Sets Won -->
+                    <div class="sets-won-box">
+                        <div class="sets-won-label">Sets Vencidos</div>
+                        <div id="team2SetsWon" class="sets-won-score">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Divider -->
+            <div class="mobile-divider"></div>
+
+            <!-- Game Status -->
+            <div class="game-status">
+                <p id="gameStatusText" class="status-text">Set 1 em andamento... (até 25 pontos)</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
